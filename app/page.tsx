@@ -90,10 +90,10 @@ export default function HomePage() {
           </li>
           <li>
             <Link
-              href="records/3fa5eb2a-9336-493a-90d9-7e73be48a33b"
+              href="records/01a21859-5af0-7169-a369-c13c5882785e"
               className="text-xl hover:text-hovering"
             >
-              도돈파치 (1997): C-Shot - 원코인(노컨티뉴) 2-6 진출 및 1억점 달성
+              도돈파치 (1997): C-Shot - 원코인(노컨티뉴) 2-7 진출 및 1억점 달성
             </Link>
           </li>
           <li>

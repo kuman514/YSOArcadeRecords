@@ -2,7 +2,7 @@ import sharp from 'sharp';
 import { createServerSideClient } from './server';
 
 const safeDirectoryPattern = /^[a-zA-Z0-9_-]+$/;
-const safeFileNamePattern = /^[a-zA-Z0-9_-]+.jpg$/;
+const safeFileNamePattern = /^[a-zA-Z0-9_-]+\.jpg$/;
 
 /**
  * Guards the storage object path against traversal. `directory` may contain

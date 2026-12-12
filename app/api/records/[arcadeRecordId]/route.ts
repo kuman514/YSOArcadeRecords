@@ -6,6 +6,7 @@ import { updateData } from '^/src/shared/supabase/database';
 import { removeUnusedImages } from '^/src/shared/supabase/image';
 import { createServerSideClient } from '^/src/shared/supabase/server';
 import { ConditionType } from '^/src/shared/supabase/types';
+import { getCrossOriginBlockResponse } from '^/src/shared/util/cross-origin-guard';
 import { generateKstDate } from '^/src/shared/util/generate-kst-date';
 import { parseDateToDatabaseString } from '^/src/shared/util/parse-date';
 import { parseEvaluation } from '^/src/shared/util/parse-evaluation';
@@ -15,6 +16,11 @@ export async function PUT(
   request: Request,
   { params }: { params: Promise<{ arcadeRecordId: string }> }
 ) {
+  const crossOriginBlockResponse = getCrossOriginBlockResponse(request);
+  if (crossOriginBlockResponse) {
+    return crossOriginBlockResponse;
+  }
+
   const supabase = await createServerSideClient();
   const { data, error } = await supabase.auth.getUser();
 

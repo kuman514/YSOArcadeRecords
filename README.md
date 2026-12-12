@@ -20,6 +20,12 @@
   - 사유: Next.js 15의 Turbopack에서 yarn berry의 Plug'n Play를 사용하지 못함.
     - 근거: [Turbopack Unsupported Features](https://nextjs.org/docs/app/api-reference/turbopack#unsupported-features)의 Yarn PnP 항목에, `We are currently not planning to support Yarn PnP in Next.js with Turbopack. (저희는 현재 Next.js Turbopack에 대한 Yarn PnP를 지원할 계획이 없습니다.)`라고 적혀 있다.
 
+## YSOArcadeRecords의 Supabase 테이블 및 스토리지 공통 정책
+- Row Level Security 활성화.
+- SELECT는 모두가 사용 가능.
+- INSERT/DELETE/UPDATE는 YSO(kuman514)의 계정만 허용.
+- 사용자의 셀프 회원가입 비활성화.
+
 ## 태스크 브레이크다운
 - ~~YSOArcadeRecords MVP 완성하기~~ (완료)
   - ~~YSOShmupRecords로부터 승계되는 페이지~~ (완료)
@@ -505,3 +511,8 @@
 - `v1.10.3` (2026년 11월 30일)
   - 멀티 이미지 픽커 드래그가 좀 더 직관적으로 작동할 수 있도록 이미지 엘리먼트를 드래그하는 중에 자리바꿈을 표시
   - 홈 페이지의 개인 통산 최고 성과 내용 변경
+- `v1.10.4` (2026년 12월 13일)
+  - 인앱 보안 향상
+    - 보안 취약점 패치를 위한 패키지 업그레이드
+    - Route Handlers에 대한 Cross-site Request Forgery 방지 처리
+    - 콘텐츠 보안 정책 재확립 등등

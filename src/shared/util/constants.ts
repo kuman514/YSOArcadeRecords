@@ -19,6 +19,6 @@ export const KOREAN_NUMBER_UNIT_BY_POW_10 = {
   100: '구골',
 };
 
-export const TIME_REG = /(\d+:[0-5]\d|\d+):([0-5]\d)(\.\d+)?/g;
+export const TIME_REG = /(\d+:[0-5]\d|\d+):([0-5]\d)(\.\d+)?/;
 
 export const INFINITE_SCROLL_OFFSET = 40;

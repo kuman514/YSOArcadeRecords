@@ -90,7 +90,6 @@ export default function ImageZoomController({
         document.addEventListener('touchend', handleOnTouchEnd, { once: true });
       }}
       onTouchMove={(event) => {
-        event.preventDefault();
         event.stopPropagation();
 
         if (event.touches.length === 2) {

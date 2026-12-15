@@ -8,9 +8,9 @@ import ArrowSquareRightSvgRepoComSvg from '^/public/icons/arrow-square-right-svg
 import { GalleryPost } from '^/src/entities/types/post';
 import ImageZoomController from '^/src/shared/image-zoom-controller';
 import { CopyLinkButton } from '^/src/shared/share/copy-link';
+import { ShareToBlueskyButton } from '^/src/shared/share/share-to-bluesky';
 import { ShareToTwitterButton } from '^/src/shared/share/share-to-twitter';
 
-import { ShareToBlueskyButton } from '^/src/shared/share/share-to-bluesky';
 import DeleteGalleryForm from './delete-form';
 
 interface Props {
@@ -111,8 +111,8 @@ export default function GalleryPostViewer({
         <div className="text-white px-4 py-2 bg-[rgba(32,32,32,0.6)] mt-12 sm:mt-0 retro-rounded-2-darkonly">
           주제: {galleryPost.theme.galleryThemeTitle}
         </div>
-        <div className="w-full flex px-4 flex-col gap-2 justify-center items-center">
-          <div className="text-white px-4 py-2 bg-[rgba(32,32,32,0.6)] retro-rounded-2-darkonly">
+        <div className="w-full flex px-4 flex-col gap-2 justify-end items-center">
+          <div className="text-white max-w-4xl max-h-[24dvh] overflow-y-auto pointer-events-auto px-4 py-2 bg-[rgba(32,32,32,0.6)] retro-rounded-2-darkonly">
             {galleryPost.title}
           </div>
           {renderCurrentPage}

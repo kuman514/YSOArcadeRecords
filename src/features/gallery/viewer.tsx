@@ -112,7 +112,7 @@ export default function GalleryPostViewer({
           주제: {galleryPost.theme.galleryThemeTitle}
         </div>
         <div className="w-full flex px-4 flex-col gap-2 justify-end items-center">
-          <div className="text-white max-w-4xl max-h-[24dvh] overflow-y-auto pointer-events-auto px-4 py-2 bg-[rgba(32,32,32,0.6)] retro-rounded-2-darkonly">
+          <div className="text-white max-w-3xl max-h-[20dvh] overflow-y-auto pointer-events-auto px-4 py-2 bg-[rgba(32,32,32,0.6)] retro-rounded-2-darkonly">
             {galleryPost.title}
           </div>
           {renderCurrentPage}

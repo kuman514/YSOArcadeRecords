@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 
-import LeftArrowSvgRepoComSvg from '^/public/icons/left-arrow-backup-2-svgrepo-com.svg';
-import RightArrowSvgRepoComSvg from '^/public/icons/right-arrow-backup-2-svgrepo-com.svg';
+import LeftArrowBackup2SvgRepoComSvg from '^/public/icons/left-arrow-backup-2-svgrepo-com.svg';
+import RightArrowBackup2SvgRepoComSvg from '^/public/icons/right-arrow-backup-2-svgrepo-com.svg';
 import { GalleryPost } from '^/src/entities/types/post';
 import ImageZoomController from '^/src/shared/image-zoom-controller';
 import { CopyLinkButton } from '^/src/shared/share/copy-link';
@@ -75,14 +75,14 @@ export default function GalleryPostViewer({
           className="w-20 h-20 pointer-events-auto text-white drop-shadow-lg cursor-pointer"
           onClick={goToPrev}
         >
-          <LeftArrowSvgRepoComSvg width="100%" height="100%" />
+          <LeftArrowBackup2SvgRepoComSvg width="100%" height="100%" />
         </button>
         <button
           type="button"
           className="w-20 h-20 pointer-events-auto text-white drop-shadow-lg cursor-pointer"
           onClick={goToNext}
         >
-          <RightArrowSvgRepoComSvg width="100%" height="100%" />
+          <RightArrowBackup2SvgRepoComSvg width="100%" height="100%" />
         </button>
       </div>
     ) : null;

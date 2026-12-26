@@ -30,3 +30,4 @@ This project follows the Feature Sliced Design architecture.
 10. If you are implementing shared-level modules, do not import ones that are in the higher levels.
 11. If you are implementing entity-level/feature-level/widget-level modules, do not import ones that are in the same or higher levels.
 12. Always start with `is` for boolean variables.
+13. Split into a constant or util module when you need to make and use it in components.

@@ -4,8 +4,8 @@ import { useInfiniteQuery } from '@tanstack/react-query';
 import { useEffect } from 'react';
 
 import PostListItem from '^/src/entities/post-list-item';
+import { INFINITE_SCROLL_OFFSET } from '^/src/shared/ui/constants';
 import Container from '^/src/shared/ui/container';
-import { INFINITE_SCROLL_OFFSET } from '^/src/shared/util/constants';
 
 import { getExtendedReviewPostList } from './data-client';
 import { convertReviewPostToPostListItem } from './util';

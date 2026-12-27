@@ -2,9 +2,9 @@ import { useInfiniteQuery } from '@tanstack/react-query';
 import { useSearchParams } from 'next/navigation';
 import { useEffect } from 'react';
 
-import { getExtendedArcadeRecordPostList } from '^/src/features/arcade-record-article/arcade-record-post-list/data-client';
-import { INFINITE_SCROLL_OFFSET } from '^/src/shared/util/constants';
 import SearchResult from '^/src/entities/search/search-result';
+import { getExtendedArcadeRecordPostList } from '^/src/features/arcade-record-article/arcade-record-post-list/data-client';
+import { INFINITE_SCROLL_OFFSET } from '^/src/shared/ui/constants';
 import Container from '^/src/shared/ui/container';
 
 import { convertArcadeRecordPostToSearchResultProps } from './util';

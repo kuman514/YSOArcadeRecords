@@ -8,6 +8,7 @@ import { toast } from 'react-toastify';
 import MultipleImagePicker from '^/src/entities/image-picker/multiple';
 import SingleImagePicker from '^/src/entities/image-picker/single';
 import { ImageListElementValue } from '^/src/entities/image-picker/types';
+import { EvaluationCriterion } from '^/src/entities/parse-evaluation/types';
 import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { ArcadeInfo } from '^/src/entities/types/arcade-info';
 import { Method } from '^/src/entities/types/method';
@@ -25,7 +26,6 @@ import Button from '^/src/shared/ui/button';
 import FormDropdown from '^/src/shared/ui/form-dropdown';
 import FormInput from '^/src/shared/ui/form-input';
 import FormTextArea from '^/src/shared/ui/form-textarea';
-import { EvaluationCriterion } from '^/src/shared/util/types';
 
 interface Props {
   post?: ArcadeRecordPost;

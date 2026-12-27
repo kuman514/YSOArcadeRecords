@@ -1,10 +1,10 @@
+import { EvaluationCriterion } from '^/src/entities/parse-evaluation/types';
 import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { PostListItemProps } from '^/src/entities/post-list-item/props';
 import {
   ArcadeRecordPost,
   ArcadeRecordPostDBColumn,
 } from '^/src/entities/types/post';
-import { EvaluationCriterion } from '^/src/shared/util/types';
 
 export function convertArcadeRecordPostDBColumnToArcadeRecordPost({
   id,

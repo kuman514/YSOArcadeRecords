@@ -1,6 +1,5 @@
-import { EvaluationCriterion } from '^/src/shared/util/types';
-
 import { TIME_REG } from './constants';
+import { EvaluationCriterion } from './types';
 
 export function parseEvaluationByScore(evaluation: string) {
   if (Number.isNaN(Number(evaluation))) {

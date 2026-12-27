@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { EvaluationCriterion } from '^/src/entities/parse-evaluation/types';
 import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { ArcadeRecordPost } from '^/src/entities/types/post';
 import { CopyLinkButton } from '^/src/shared/share/copy-link';
@@ -8,7 +9,6 @@ import Container from '^/src/shared/ui/container';
 import Tag from '^/src/shared/ui/tag';
 import UnorderedList from '^/src/shared/ui/unordered-list';
 import { parseDateToString } from '^/src/shared/util/parse-date';
-import { EvaluationCriterion } from '^/src/shared/util/types';
 
 import { ShareToBlueskyButton } from '^/src/shared/share/share-to-bluesky';
 import ArcadeRecordThumbnail from './arcade-record-thumbnail';

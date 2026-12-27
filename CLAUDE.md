@@ -30,3 +30,4 @@ This project follows the Feature Sliced Design architecture.
 10. If you are implementing shared-level modules, do not import ones that are in the higher levels.
 11. If you are implementing entity-level/feature-level/widget-level modules, do not import ones that are in the same or higher levels.
 12. Always start with `is` for boolean variables.
+13. Do not declare constants or utils in component files, even if they are used only once. Put them in separate constant/util modules within the same slice, or in `src/shared/` if they have no business logic. Handlers and values that depend on props, state, or hooks may stay in the component.

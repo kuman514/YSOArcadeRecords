@@ -3,10 +3,10 @@ import { NextResponse } from 'next/server';
 
 import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { ArcadeRecordPostDBInput } from '^/src/entities/types/post';
+import { getCrossOriginBlockResponse } from '^/src/shared/cross-origin/util';
 import { insertData } from '^/src/shared/supabase/database';
 import { removeUnusedImages } from '^/src/shared/supabase/image';
 import { createServerSideClient } from '^/src/shared/supabase/server';
-import { getCrossOriginBlockResponse } from '^/src/shared/util/cross-origin-guard';
 import { generateKstDate } from '^/src/shared/util/generate-kst-date';
 import { parseDateToDatabaseString } from '^/src/shared/util/parse-date';
 import { EvaluationCriterion } from '^/src/shared/util/types';

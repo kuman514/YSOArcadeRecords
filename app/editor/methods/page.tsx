@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 import MethodForm from '^/src/features/method/form';
+import { APP_NAME } from '^/src/shared/environment/constants';
 import { createServerSideClient } from '^/src/shared/supabase/server';
-import { APP_NAME } from '^/src/shared/util/is-production';
 
 export const metadata: Metadata = {
   title: `플레이 수단 편집기 :: ${APP_NAME}`,

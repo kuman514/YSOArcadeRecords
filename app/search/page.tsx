@@ -7,7 +7,7 @@ import { getArcadeRecordPostList } from '^/src/features/arcade-record-article/ar
 import { convertArcadeRecordPostToSearchResultProps } from '^/src/features/arcade-record-article/search-result-list/util';
 import { getGalleryList } from '^/src/features/gallery/data';
 import { getReviewPostList } from '^/src/features/review-article/review-post-list/data';
-import { APP_NAME } from '^/src/shared/util/is-production';
+import { APP_NAME } from '^/src/shared/environment/constants';
 
 interface Props {
   searchParams: Promise<{

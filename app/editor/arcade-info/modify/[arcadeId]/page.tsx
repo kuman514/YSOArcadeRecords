@@ -3,8 +3,8 @@ import { notFound, redirect } from 'next/navigation';
 
 import { getArcadeInfo } from '^/src/features/arcade-info/data';
 import ArcadeInfoForm from '^/src/features/arcade-info/form';
+import { APP_NAME } from '^/src/shared/environment/constants';
 import { createServerSideClient } from '^/src/shared/supabase/server';
-import { APP_NAME } from '^/src/shared/util/is-production';
 
 export const metadata: Metadata = {
   title: `아케이드 부문 편집 :: ${APP_NAME}`,

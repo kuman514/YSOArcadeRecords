@@ -2,9 +2,9 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
 
+import { APP_NAME } from '^/src/shared/environment/constants';
 import { createServerSideClient } from '^/src/shared/supabase/server';
 import Container from '^/src/shared/ui/container';
-import { APP_NAME } from '^/src/shared/util/is-production';
 
 export const metadata: Metadata = {
   title: `아케이드 정보 편집기 :: ${APP_NAME}`,

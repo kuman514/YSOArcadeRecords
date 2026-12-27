@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 
-import { IS_PRODUCTION } from '^/src/shared/util/is-production';
+import { IS_PRODUCTION } from '^/src/shared/environment/constants';
 
 export default function TitleLink() {
   return (

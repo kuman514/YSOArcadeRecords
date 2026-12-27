@@ -1,12 +1,12 @@
-import { Metadata } from 'next';
 import { dehydrate, QueryClient } from '@tanstack/react-query';
+import { Metadata } from 'next';
 import Link from 'next/link';
 
 import EmptySvg from '^/public/status/empty.svg';
-import { APP_NAME } from '^/src/shared/util/is-production';
 import { ITEMS_PER_PAGE } from '^/src/entities/constants/pagenation';
-import RecordSearchResultList from '^/src/features/arcade-record-article/search-result-list';
 import { getArcadeRecordPostList } from '^/src/features/arcade-record-article/arcade-record-post-list/data';
+import RecordSearchResultList from '^/src/features/arcade-record-article/search-result-list';
+import { APP_NAME } from '^/src/shared/environment/constants';
 
 interface Props {
   searchParams: Promise<{

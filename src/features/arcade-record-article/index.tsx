@@ -3,12 +3,12 @@ import Link from 'next/link';
 import { EvaluationCriterion } from '^/src/entities/parse-evaluation/types';
 import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { ArcadeRecordPost } from '^/src/entities/types/post';
+import { parseDateToString } from '^/src/shared/date/util';
 import { CopyLinkButton } from '^/src/shared/share/copy-link';
 import { ShareToTwitterButton } from '^/src/shared/share/share-to-twitter';
 import Container from '^/src/shared/ui/container';
 import Tag from '^/src/shared/ui/tag';
 import UnorderedList from '^/src/shared/ui/unordered-list';
-import { parseDateToString } from '^/src/shared/util/parse-date';
 
 import { ShareToBlueskyButton } from '^/src/shared/share/share-to-bluesky';
 import ArcadeRecordThumbnail from './arcade-record-thumbnail';

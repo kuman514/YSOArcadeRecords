@@ -3,11 +3,11 @@ import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import EmptySvg from '^/public/status/empty.svg';
-import { ITEMS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import { getArcadeInfo } from '^/src/features/arcade-info/data';
 import ArcadeRecordPostList from '^/src/features/arcade-record-article/arcade-record-post-list';
 import { getArcadeRecordPostList } from '^/src/features/arcade-record-article/arcade-record-post-list/data';
-import { APP_NAME } from '^/src/shared/util/is-production';
+import { APP_NAME } from '^/src/shared/environment/constants';
+import { ITEMS_PER_PAGE } from '^/src/shared/pagenation/constants';
 
 interface Props {
   searchParams: Promise<{

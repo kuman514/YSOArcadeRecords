@@ -2,10 +2,10 @@ import { QueryClient, dehydrate } from '@tanstack/react-query';
 import { Metadata } from 'next';
 
 import EmptySvg from '^/public/status/empty.svg';
-import { GALLERY_PHOTOS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import GalleryPostList from '^/src/features/gallery';
 import { getGalleryList } from '^/src/features/gallery/data';
-import { APP_NAME } from '^/src/shared/util/is-production';
+import { APP_NAME } from '^/src/shared/environment/constants';
+import { GALLERY_PHOTOS_PER_PAGE } from '^/src/shared/pagenation/constants';
 
 export const metadata: Metadata = {
   title: `갤러리 :: ${APP_NAME}`,

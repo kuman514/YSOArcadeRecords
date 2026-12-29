@@ -1,8 +1,8 @@
+import { EvaluationCriterion } from '^/src/entities/parse-evaluation/types';
+import { parseEvaluation } from '^/src/entities/parse-evaluation/util';
 import { SearchResultProps } from '^/src/entities/search/types';
 import { ArcadeRecordPost } from '^/src/entities/types/post';
-import { parseDateToString } from '^/src/shared/util/parse-date';
-import { parseEvaluation } from '^/src/shared/util/parse-evaluation';
-import { EvaluationCriterion } from '^/src/shared/util/types';
+import { parseDateToString } from '^/src/shared/date/util';
 
 export function convertArcadeRecordPostToSearchResultProps({
   title,

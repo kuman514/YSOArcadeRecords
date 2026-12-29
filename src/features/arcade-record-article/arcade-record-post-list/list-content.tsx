@@ -5,8 +5,8 @@ import { useSearchParams } from 'next/navigation';
 import { useEffect } from 'react';
 
 import PostListItem from '^/src/entities/post-list-item';
+import { INFINITE_SCROLL_OFFSET } from '^/src/shared/ui/constants';
 import Container from '^/src/shared/ui/container';
-import { INFINITE_SCROLL_OFFSET } from '^/src/shared/util/constants';
 
 import { getExtendedArcadeRecordPostList } from './data-client';
 import { convertArcadeRecordPostToPostListItem } from './util';
@@ -61,8 +61,8 @@ export function ArcadeRecordPostListContent() {
   const data = rawData?.pages.map((page) =>
     page.content.map(convertArcadeRecordPostToPostListItem)
   );
-  const renderData = data?.map((page, i) =>
-    page.map((postListItem, j) => (
+  const renderData = data?.map((page, _) =>
+    page.map((postListItem, __) => (
       <PostListItem key={postListItem.id} {...postListItem} />
     ))
   );

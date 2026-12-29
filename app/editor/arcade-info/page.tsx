@@ -2,8 +2,8 @@ import { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 
 import ArcadeInfoList from '^/src/features/arcade-info/list';
+import { APP_NAME } from '^/src/shared/environment/constants';
 import { createServerSideClient } from '^/src/shared/supabase/server';
-import { APP_NAME } from '^/src/shared/util/is-production';
 
 export const metadata: Metadata = {
   title: `아케이드 부문 리스트 :: ${APP_NAME}`,

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { toast } from 'react-toastify';
 
-import { IS_PRODUCTION } from '^/src/shared/util/is-production';
+import { IS_PRODUCTION } from '^/src/shared/environment/constants';
 
 import { OBJECT_STORE_NAME } from './constants';
 import { deleteFromIndexedDatabase } from './delete';

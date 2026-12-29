@@ -4,9 +4,11 @@ import { useActionState, useState } from 'react';
 
 import FormInput from '^/src/shared/ui/form-input';
 
-import { checkIsEmailValid } from '^/src/shared/util/email';
-import { checkIsPasswordValid } from '^/src/shared/util/password';
 import { useLoadingBlockModal } from '^/src/shared/modal/loading-block';
+import {
+  checkIsEmailValid,
+  checkIsPasswordValid,
+} from '^/src/shared/signin/util';
 import Button from '^/src/shared/ui/button';
 
 import { AuthActionState } from './action-state';

@@ -4,8 +4,8 @@ import KeySkeletonSvgRepoComSvg from '^/public/icons/key-skeleton-svgrepo-com.sv
 import SignOutForm from '^/src/features/auth/sign-out-form';
 import SearchBar from '^/src/features/search';
 import SidebarCaller from '^/src/features/sidebar/caller';
+import { IS_PRODUCTION } from '^/src/shared/environment/constants';
 import { createServerSideClient } from '^/src/shared/supabase/server';
-import { IS_PRODUCTION } from '^/src/shared/util/is-production';
 
 import AuthLinkArea from './link-area';
 import MenuDrawer from './menu-drawer';

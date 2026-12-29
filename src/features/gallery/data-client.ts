@@ -1,5 +1,5 @@
-import { GALLERY_PHOTOS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import { GalleryPostDBColumn } from '^/src/entities/types/post';
+import { GALLERY_PHOTOS_PER_PAGE } from '^/src/shared/pagenation/constants';
 import { selectDataClientSide } from '^/src/shared/supabase/database-client';
 import { ConditionType, Where } from '^/src/shared/supabase/types';
 

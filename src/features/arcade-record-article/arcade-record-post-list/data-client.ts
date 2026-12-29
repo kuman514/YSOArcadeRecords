@@ -1,6 +1,6 @@
-import { ITEMS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import { ArcadeInfo } from '^/src/entities/types/arcade-info';
 import { ArcadeRecordPostDBColumn } from '^/src/entities/types/post';
+import { ITEMS_PER_PAGE } from '^/src/shared/pagenation/constants';
 import { selectDataClientSide } from '^/src/shared/supabase/database-client';
 import { ConditionType, Where } from '^/src/shared/supabase/types';
 

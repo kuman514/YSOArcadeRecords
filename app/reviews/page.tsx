@@ -2,10 +2,10 @@ import { QueryClient, dehydrate } from '@tanstack/react-query';
 import { Metadata } from 'next';
 
 import EmptySvg from '^/public/status/empty.svg';
-import { ITEMS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import ReviewPostList from '^/src/features/review-article/review-post-list';
 import { getReviewPostList } from '^/src/features/review-article/review-post-list/data';
 import { APP_NAME } from '^/src/shared/environment/constants';
+import { ITEMS_PER_PAGE } from '^/src/shared/pagenation/constants';
 
 export const metadata: Metadata = {
   title: `리뷰 목록 :: ${APP_NAME}`,

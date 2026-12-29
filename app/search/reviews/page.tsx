@@ -3,10 +3,10 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 
 import EmptySvg from '^/public/status/empty.svg';
-import { ITEMS_PER_PAGE } from '^/src/entities/constants/pagenation';
 import { getReviewPostList } from '^/src/features/review-article/review-post-list/data';
 import ReviewSearchResultList from '^/src/features/review-article/search-result-list';
 import { APP_NAME } from '^/src/shared/environment/constants';
+import { ITEMS_PER_PAGE } from '^/src/shared/pagenation/constants';
 
 interface Props {
   searchParams: Promise<{

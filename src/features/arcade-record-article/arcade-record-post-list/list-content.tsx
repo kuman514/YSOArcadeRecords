@@ -61,8 +61,8 @@ export function ArcadeRecordPostListContent() {
   const data = rawData?.pages.map((page) =>
     page.content.map(convertArcadeRecordPostToPostListItem)
   );
-  const renderData = data?.map((page, i) =>
-    page.map((postListItem, j) => (
+  const renderData = data?.map((page, _) =>
+    page.map((postListItem, __) => (
       <PostListItem key={postListItem.id} {...postListItem} />
     ))
   );
